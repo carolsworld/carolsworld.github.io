@@ -1,1 +1,1 @@
-# Carol Lo — one-page website
+https://carolsworld.github.io/
